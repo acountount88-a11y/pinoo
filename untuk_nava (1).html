@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#fff0f4"><title>Untuk Nava ♡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#563b45;background:linear-gradient(145deg,#fff7f7,#ffe5ed 55%,#fff2e9);overflow-x:hidden}main{width:min(92%,680px);margin:auto;padding:42px 0 55px;text-align:center}.eyebrow{font:600 12px Arial;letter-spacing:3px;text-transform:uppercase;color:#b94f70}h1{font-size:clamp(42px,10vw,72px);font-weight:400;margin:14px 0 8px;color:#a84465}.sub{font:15px Arial;line-height:1.7;color:#805b67}.card{margin:28px auto 0;padding:28px 24px;background:#ffffffc9;border:1px solid white;border-radius:25px;box-shadow:0 15px 45px #b94f7020;max-width:540px}.heart{font-size:38px;color:#d66d8d;animation:pulse 1.8s infinite}@keyframes pulse{50%{transform:scale(1.18)}}button{border:0;border-radius:999px;background:#b94f70;color:white;padding:13px 24px;font:600 14px Arial;cursor:pointer}.letter{display:none;text-align:left;margin-top:22px;padding:22px;border-radius:17px;background:#fff8fa;line-height:1.85;font-size:17px;white-space:pre-line}.letter.show{display:block;animation:fade .5s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}footer{margin-top:30px;font:12px Arial;color:#a47785}.spark{position:fixed;pointer-events:none;opacity:.55;color:#d66d8d;animation:float 7s linear infinite}@keyframes float{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-10vh) rotate(300deg)}}
+</style></head><body><main><div class="eyebrow">A little website made with love</div><div class="heart">♡</div><h1>Hai, Nava</h1><p class="sub">Ada sesuatu kecil yang Vino ingin sampaikan buat kamu.</p><section class="card"><p style="font-size:19px;line-height:1.7;margin:0 0 22px">Untuk seseorang yang punya tempat spesial di hati Vino.</p><button id="openBtn">Buka surat kecilnya 💌</button><div class="letter" id="letter">Hai Nava,
+
+Makasih sudah hadir dan jadi bagian indah dalam hari-hari Vino. Semoga kita selalu bisa saling menghargai, saling mendukung, dan terus punya banyak cerita baik untuk dikenang.
+
+Kalau suatu hari terasa melelahkan, semoga kita tetap ingat untuk saling mendengarkan dan memahami.
+
+Jaga diri baik-baik, ya.
+
+— Dari Vino, untuk Nava ♡</div></section><footer>Dibuat khusus untuk Nava · dari Vino ♡</footer></main>
+<script>
+document.getElementById('openBtn').addEventListener('click',()=>{const l=document.getElementById('letter');l.classList.toggle('show');document.getElementById('openBtn').textContent=l.classList.contains('show')?'Tutup surat 💗':'Buka surat kecilnya 💌'});
+for(let i=0;i<12;i++){const s=document.createElement('div');s.className='spark';s.textContent=i%2?'♡':'✦';s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*7)+'s';s.style.fontSize=(14+Math.random()*16)+'px';document.body.appendChild(s)}
+</script></body></html>
